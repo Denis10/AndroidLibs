@@ -2,7 +2,7 @@
 
 Custom ktlint ruleset published as a JVM library.
 
-- Artifact: `com.stifler.libs:lint-rules:0.1.0`
+- Artifact: `com.stifler.libs:lint-rules:0.1.1`
 - Kotlin package: `com.stifler.lint_rules`
 - Rule set ID: `stifler`
 - Current rules:
@@ -23,10 +23,10 @@ plugins {
 
 dependencies {
     // From Maven / publishToMavenLocal
-    ktlint("com.stifler.libs:lint-rules:0.1.0")
+    ktlint("com.stifler.libs:lint-rules:0.1.1")
 
     // Or from JitPack:
-    // ktlint("com.github.Denis10.AndroidLibs:lint-rules:v0.1.0")
+    // ktlint("com.github.Denis10.AndroidLibs:lint-rules:v0.1.1")
 }
 ```
 

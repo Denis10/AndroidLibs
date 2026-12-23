@@ -2,7 +2,7 @@
 
 Compose helpers for Android runtime-permission flows and location/GPS gates.
 
-- Artifact: `com.stifler.libs:permissions:0.1.0`
+- Artifact: `com.stifler.libs:permissions:0.1.1`
 - Package: `com.stifler.libs.permissions`
 - `minSdk`: 26
 - Java/Kotlin target: 17
@@ -13,10 +13,10 @@ Compose helpers for Android runtime-permission flows and location/GPS gates.
 
 ```kotlin
 // From Maven / publishToMavenLocal
-implementation("com.stifler.libs:permissions:0.1.0")
+implementation("com.stifler.libs:permissions:0.1.1")
 
 // Or from JitPack:
-implementation("com.github.Denis10.AndroidLibs:permissions:v0.1.0")
+implementation("com.github.Denis10.AndroidLibs:permissions:v0.1.1")
 ```
 
 The library does not declare Android permissions in its manifest; declare the

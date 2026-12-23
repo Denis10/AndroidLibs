@@ -3,7 +3,7 @@
 Reusable Gradle convention plugins shared by this repository and consumable from
 other projects.
 
-- Plugin project artifact: `com.stifler.libs.build_logic:convention:0.1.0`
+- Plugin project artifact: `com.stifler.libs.build_logic:convention:0.1.1`
 - Kotlin package: `com.stifler.libs.build_logic`
 
 ## Plugins
@@ -59,9 +59,9 @@ plugins {
 
 This publishes:
 
-- `com.stifler.libs.build_logic:convention:0.1.0`
+- `com.stifler.libs.build_logic:convention:0.1.1`
 - plugin marker artifacts, e.g.
-  `com.stifler.libs.build_logic.android.library:com.stifler.libs.build_logic.android.library.gradle.plugin:0.1.0`
+  `com.stifler.libs.build_logic.android.library:com.stifler.libs.build_logic.android.library.gradle.plugin:0.1.1`
 
 Once published to Maven/JitPack/Central, a consumer can use the plugin markers
 from `pluginManagement { repositories { ... } }` instead of `includeBuild`.

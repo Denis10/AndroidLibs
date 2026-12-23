@@ -142,9 +142,9 @@ plugins {
 
 dependencies {
     // Local Maven publication
-    ktlint("com.stifler.libs:lint-rules:0.1.0")
+    ktlint("com.stifler.libs:lint-rules:0.1.1")
     // Or from JitPack:
-    // ktlint("com.github.Denis10.AndroidLibs:lint-rules:v0.1.0")
+    // ktlint("com.github.Denis10.AndroidLibs:lint-rules:v0.1.1")
 }
 ```
 
@@ -190,14 +190,14 @@ Adding a rule:
 Local Maven coordinates:
 
 ```text
-com.stifler.libs:permissions:0.1.0
-com.stifler.libs:lint-rules:0.1.0
-com.stifler.libs:all:0.1.0
+com.stifler.libs:permissions:0.1.1
+com.stifler.libs:lint-rules:0.1.1
+com.stifler.libs:all:0.1.1
 
 # Convention plugin artifact
-com.stifler.libs.build_logic:convention:0.1.0
+com.stifler.libs.build_logic:convention:0.1.1
 # Plugin markers are also published, e.g.:
-com.stifler.libs.build_logic.android.library:com.stifler.libs.build_logic.android.library.gradle.plugin:0.1.0
+com.stifler.libs.build_logic.android.library:com.stifler.libs.build_logic.android.library.gradle.plugin:0.1.1
 ```
 
 ## Reuse the build-logic library in another project
@@ -229,7 +229,7 @@ reuse the helpers in `ProjectExtensions.kt` / `Publishing.kt` (`libsExt`,
 
 ## Use from Git (JitPack)
 
-Published on JitPack: <https://jitpack.io/#Denis10/AndroidLibs/v0.1.0>.
+Published on JitPack: <https://jitpack.io/#Denis10/AndroidLibs/v0.1.1>.
 
 Tag future releases the same way:
 
@@ -254,13 +254,13 @@ Then depend on one library or all Android runtime libraries:
 
 ```kotlin
 // One library
-implementation("com.github.Denis10.AndroidLibs:permissions:v0.1.0")
+implementation("com.github.Denis10.AndroidLibs:permissions:v0.1.1")
 
 // All Android runtime libraries (JitPack's aggregate for a multi-module repo)
-implementation("com.github.Denis10:AndroidLibs:v0.1.0")
+implementation("com.github.Denis10:AndroidLibs:v0.1.1")
 
 // Lint rules (build-time dependency)
-ktlint("com.github.Denis10.AndroidLibs:lint-rules:v0.1.0")
+ktlint("com.github.Denis10.AndroidLibs:lint-rules:v0.1.1")
 ```
 
 JitPack builds the tag on first request (at <https://jitpack.io>), so the first
@@ -294,9 +294,9 @@ Future Maven Central coordinates (not published yet; available after switching
 `GROUP` to the verified Central namespace and setting up signing/upload):
 
 ```text
-io.github.denis10:permissions:0.1.0   # one Android library
-io.github.denis10:lint-rules:0.1.0    # ktlint ruleset
-io.github.denis10:all:0.1.0           # all Android runtime libraries
+io.github.denis10:permissions:0.1.1   # one Android library
+io.github.denis10:lint-rules:0.1.1    # ktlint ruleset
+io.github.denis10:all:0.1.1           # all Android runtime libraries
 ```
 
 ## Add a new library

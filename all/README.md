@@ -4,9 +4,9 @@ Aggregate Android library artifact that exposes every published Android runtime
 library through `api` dependencies, so consumers can pull all libraries with one
 dependency.
 
-- Artifact: `com.stifler.libs:all:0.1.0`
+- Artifact: `com.stifler.libs:all:0.1.1`
 - Currently depends on:
-  - `com.stifler.libs:permissions:0.1.0`
+  - `com.stifler.libs:permissions:0.1.1`
 
 `lint-rules` is intentionally **not** included because it is a build-time ktlint
 ruleset, not an Android runtime dependency.
@@ -15,10 +15,10 @@ ruleset, not an Android runtime dependency.
 
 ```kotlin
 // From Maven / publishToMavenLocal
-implementation("com.stifler.libs:all:0.1.0")
+implementation("com.stifler.libs:all:0.1.1")
 
 // Or JitPack's generated aggregate for the whole multi-module repo:
-implementation("com.github.Denis10:AndroidLibs:v0.1.0")
+implementation("com.github.Denis10:AndroidLibs:v0.1.1")
 ```
 
 Prefer individual modules when an app only needs one library; use `all` when
