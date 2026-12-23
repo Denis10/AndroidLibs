@@ -16,7 +16,7 @@ class NoDoubleBangRule :
         about =
             Rule.About(
                 maintainer = "stifler",
-                repositoryUrl = "https://github.com/vodolazskyi/AndroidLibs",
+                repositoryUrl = "https://github.com/Denis10/AndroidLibs",
             ),
     ),
     RuleAutocorrectApproveHandler {

@@ -25,8 +25,8 @@ dependencies {
     // From Maven / publishToMavenLocal
     ktlint("com.stifler.libs:lint-rules:0.1.0")
 
-    // Or from JitPack after tagging the repo:
-    // ktlint("com.github.<owner>.AndroidLibs:lint-rules:v0.1.0")
+    // Or from JitPack:
+    // ktlint("com.github.Denis10.AndroidLibs:lint-rules:v0.1.0")
 }
 ```
 
@@ -89,7 +89,7 @@ ktlint_stifler = disabled
            ruleId = RuleId("$RULE_SET_ID:example-rule"),
            about = Rule.About(
                maintainer = "stifler",
-               repositoryUrl = "https://github.com/vodolazskyi/AndroidLibs",
+               repositoryUrl = "https://github.com/Denis10/AndroidLibs",
            ),
        ),
        RuleAutocorrectApproveHandler {

@@ -18,7 +18,7 @@ ruleset, not an Android runtime dependency.
 implementation("com.stifler.libs:all:0.1.0")
 
 // Or JitPack's generated aggregate for the whole multi-module repo:
-implementation("com.github.<owner>:AndroidLibs:v0.1.0")
+implementation("com.github.Denis10:AndroidLibs:v0.1.0")
 ```
 
 Prefer individual modules when an app only needs one library; use `all` when

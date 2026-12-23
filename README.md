@@ -4,6 +4,8 @@ A single Gradle multi-project repository for Android libraries, a ktlint ruleset
 library, a reusable convention-plugin library, and one sample app for all
 libraries.
 
+Licensed under the [Apache License 2.0](LICENSE).
+
 ## Repository layout
 
 ```text
@@ -141,8 +143,8 @@ plugins {
 dependencies {
     // Local Maven publication
     ktlint("com.stifler.libs:lint-rules:0.1.0")
-    // Or from JitPack after tagging:
-    // ktlint("com.github.<owner>.AndroidLibs:lint-rules:v0.1.0")
+    // Or from JitPack:
+    // ktlint("com.github.Denis10.AndroidLibs:lint-rules:v0.1.0")
 }
 ```
 
@@ -157,8 +159,7 @@ ktlint_stifler_no-double-bang = disabled
 ```
 
 Changing the root `.editorconfig` and rebuilding updates the bundled default
-copy automatically; `DocsHidden/.editorconfig` is kept untouched as the original
-reference.
+copy automatically.
 
 Adding a rule:
 1. Add a `Rule` implementation under
@@ -228,11 +229,13 @@ reuse the helpers in `ProjectExtensions.kt` / `Publishing.kt` (`libsExt`,
 
 ## Use from Git (JitPack)
 
-Push the repository to GitHub (public repo), then tag a release:
+Published on JitPack: <https://jitpack.io/#Denis10/AndroidLibs/v0.1.0>.
+
+Tag future releases the same way:
 
 ```bash
-git tag v0.1.0
-git push origin v0.1.0
+git tag v0.1.1
+git push origin v0.1.1
 ```
 
 Add JitPack to the consumer's `settings.gradle.kts`:
@@ -251,13 +254,13 @@ Then depend on one library or all Android runtime libraries:
 
 ```kotlin
 // One library
-implementation("com.github.<owner>.AndroidLibs:permissions:v0.1.0")
+implementation("com.github.Denis10.AndroidLibs:permissions:v0.1.0")
 
 // All Android runtime libraries (JitPack's aggregate for a multi-module repo)
-implementation("com.github.<owner>:AndroidLibs:v0.1.0")
+implementation("com.github.Denis10:AndroidLibs:v0.1.0")
 
 // Lint rules (build-time dependency)
-ktlint("com.github.<owner>.AndroidLibs:lint-rules:v0.1.0")
+ktlint("com.github.Denis10.AndroidLibs:lint-rules:v0.1.0")
 ```
 
 JitPack builds the tag on first request (at <https://jitpack.io>), so the first
@@ -276,22 +279,24 @@ as the zero-setup git dependency path.
 Before your first Central release:
 
 1. Register/verify a namespace in the Central Portal. Without your own domain,
-   verify `io.github.<your-github-username>` and set `GROUP=io.github.<username>`
-   in `gradle.properties`.
-2. Fill the `POM_*` properties in `gradle.properties` (`POM_URL`,
-   `POM_LICENSE_*`, `POM_DEVELOPER_*`, `POM_SCM_*`) and add a `LICENSE` file.
+   verify `io.github.denis10` and set `GROUP=io.github.denis10` in
+   `gradle.properties` (JitPack coordinates stay under `com.github.Denis10...`
+   regardless of `GROUP`).
+2. POM metadata and the Apache-2.0 license are already filled in
+   (`LICENSE`, `POM_URL`, `POM_LICENSE_*`, `POM_DEVELOPER_*`, `POM_SCM_*`).
    Central requires complete POM metadata and GPG signatures.
 3. Add a Central publisher plugin (for example `com.vanniktech.maven.publish`,
    or `com.gradleup.nmcp` to upload the existing `maven-publish` publications
    through the Central Portal API) and a GPG key.
 4. Publish on a tag with a GitHub Actions workflow or locally.
 
-Published coordinates:
+Future Maven Central coordinates (not published yet; available after switching
+`GROUP` to the verified Central namespace and setting up signing/upload):
 
 ```text
-com.stifler.libs:permissions:0.1.0   # one Android library
-com.stifler.libs:lint-rules:0.1.0    # ktlint ruleset
-com.stifler.libs:all:0.1.0           # all Android runtime libraries
+io.github.denis10:permissions:0.1.0   # one Android library
+io.github.denis10:lint-rules:0.1.0    # ktlint ruleset
+io.github.denis10:all:0.1.0           # all Android runtime libraries
 ```
 
 ## Add a new library

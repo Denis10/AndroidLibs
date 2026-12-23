@@ -15,8 +15,8 @@ Compose helpers for Android runtime-permission flows and location/GPS gates.
 // From Maven / publishToMavenLocal
 implementation("com.stifler.libs:permissions:0.1.0")
 
-// Or from JitPack after tagging the repo:
-implementation("com.github.<owner>.AndroidLibs:permissions:v0.1.0")
+// Or from JitPack:
+implementation("com.github.Denis10.AndroidLibs:permissions:v0.1.0")
 ```
 
 The library does not declare Android permissions in its manifest; declare the
